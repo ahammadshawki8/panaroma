@@ -25,6 +25,11 @@
       "id": "5a9cc18e-6798-4c32-babc-b27d659b1e15",
       "name": "Vouch",
       "createdAt": "2026-11-29T19:19:00.501Z"
+    },
+    {
+      "id": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "name": "Planchette",
+      "createdAt": "2026-12-04T17:42:02.129Z"
     }
   ],
   "files": [
@@ -558,6 +563,132 @@
       "mime": "image/png",
       "size": 1316528,
       "createdAt": "2026-11-29T19:19:00.516Z"
+    },
+    {
+      "id": "e218ce6e-584e-4bac-871f-3cb061f58519",
+      "path": "files/e218ce6e-584e-4bac-871f-3cb061f58519.png",
+      "name": "planchette-cover",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/png",
+      "size": 2827421,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "909e57e9-f7ce-4626-947e-519fcd50d58f",
+      "path": "files/909e57e9-f7ce-4626-947e-519fcd50d58f.png",
+      "name": "planchette-numbers",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/png",
+      "size": 354609,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "342cd1d8-9c19-4ca8-8d08-e3390079409c",
+      "path": "files/342cd1d8-9c19-4ca8-8d08-e3390079409c.png",
+      "name": "planchette-journey",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/png",
+      "size": 310262,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "a8e548d7-354d-4ebd-9836-135e8f697193",
+      "path": "files/a8e548d7-354d-4ebd-9836-135e8f697193.png",
+      "name": "planchette-results",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/png",
+      "size": 252906,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "40602fb8-528c-48a2-8be5-fa5e5180c4db",
+      "path": "files/40602fb8-528c-48a2-8be5-fa5e5180c4db.png",
+      "name": "planchette-architecture",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/png",
+      "size": 383016,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "90556455-c5ea-4578-886a-7e04dd4e15e6",
+      "path": "files/90556455-c5ea-4578-886a-7e04dd4e15e6.png",
+      "name": "planchette-kiro",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/png",
+      "size": 309178,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "ff1781a5-7635-4c1f-aca1-ef7e182e6432",
+      "path": "files/ff1781a5-7635-4c1f-aca1-ef7e182e6432.png",
+      "name": "planchette-different",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/png",
+      "size": 338643,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "7e90e904-8382-48ee-8df4-b9f59100a1e4",
+      "path": "files/7e90e904-8382-48ee-8df4-b9f59100a1e4.gif",
+      "name": "planchette-wisp-tour",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/gif",
+      "size": 5107877,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "d20fa1c2-049b-49df-995e-38d83b48ffc7",
+      "path": "files/d20fa1c2-049b-49df-995e-38d83b48ffc7.gif",
+      "name": "planchette-conversation",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/gif",
+      "size": 8116332,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "63a3dceb-6bdc-4085-9c6b-61d33b5ccf3c",
+      "path": "files/63a3dceb-6bdc-4085-9c6b-61d33b5ccf3c.gif",
+      "name": "planchette-camera-blink",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/gif",
+      "size": 7593386,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "61c22e80-e137-42bb-b084-0350329f59d2",
+      "path": "files/61c22e80-e137-42bb-b084-0350329f59d2.gif",
+      "name": "planchette-arduino",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/gif",
+      "size": 12324892,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "3f094625-8e1d-4cdc-966b-e0858b9a2379",
+      "path": "files/3f094625-8e1d-4cdc-966b-e0858b9a2379.gif",
+      "name": "planchette-painmap",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/gif",
+      "size": 5840177,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "07718439-f0ff-4f18-8a6d-54513b5d2255",
+      "path": "files/07718439-f0ff-4f18-8a6d-54513b5d2255.gif",
+      "name": "planchette-possession",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/gif",
+      "size": 5705053,
+      "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "b5a7b9aa-2d37-4868-b460-918fe44f73d6",
+      "path": "files/b5a7b9aa-2d37-4868-b460-918fe44f73d6.jpg",
+      "name": "planchette-arduino-side-by-side",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/jpeg",
+      "size": 104567,
+      "createdAt": "2026-12-04T17:42:02.129Z"
     }
   ]
 }
