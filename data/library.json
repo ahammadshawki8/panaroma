@@ -689,6 +689,15 @@
       "mime": "image/jpeg",
       "size": 104567,
       "createdAt": "2026-12-04T17:42:02.129Z"
+    },
+    {
+      "id": "3f9c561d-4965-46b7-9c38-7fe08124e6f2",
+      "path": "files/3f9c561d-4965-46b7-9c38-7fe08124e6f2.png",
+      "name": "planchette-architecture-v2",
+      "folderId": "f008b065-8aa2-4f0a-b6cc-4a09e6be6964",
+      "mime": "image/png",
+      "size": 542473,
+      "createdAt": "2026-12-04T18:12:49.764Z"
     }
   ]
 }
