@@ -856,6 +856,15 @@
       "mime": "image/png",
       "size": 353317,
       "createdAt": "2026-12-08T21:13:07.562Z"
+    },
+    {
+      "id": "87dfa577-daef-497b-8832-d5391ed188bd",
+      "path": "files/87dfa577-daef-497b-8832-d5391ed188bd.png",
+      "name": "unwind-architecture-technical",
+      "folderId": "1d34d74d-b83b-4bdf-b1c0-01639bb14edf",
+      "mime": "image/png",
+      "size": 330502,
+      "createdAt": "2026-12-08T21:31:18.350Z"
     }
   ]
 }
