@@ -1005,6 +1005,78 @@
       "mime": "image/gif",
       "size": 5177775,
       "createdAt": "2026-12-15T17:58:42.250Z"
+    },
+    {
+      "id": "485b75b0-2f50-4bdb-98c4-af31eb932af3",
+      "path": "files/485b75b0-2f50-4bdb-98c4-af31eb932af3.gif",
+      "name": "GIF pumps stabilised",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/gif",
+      "size": 9257226,
+      "createdAt": "2026-12-15T18:23:44.578Z"
+    },
+    {
+      "id": "20657b48-e12a-4138-ac2f-305e8f89c6d3",
+      "path": "files/20657b48-e12a-4138-ac2f-305e8f89c6d3.gif",
+      "name": "GIF drive stabilised",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/gif",
+      "size": 13344646,
+      "createdAt": "2026-12-15T18:23:44.578Z"
+    },
+    {
+      "id": "b929f02d-adf4-41a9-93e5-fb49f63feb0c",
+      "path": "files/b929f02d-adf4-41a9-93e5-fb49f63feb0c.gif",
+      "name": "GIF clamp stabilised",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/gif",
+      "size": 11721617,
+      "createdAt": "2026-12-15T18:23:44.578Z"
+    },
+    {
+      "id": "4b882d3b-7e2e-44b2-b132-e3d81493d706",
+      "path": "files/4b882d3b-7e2e-44b2-b132-e3d81493d706.gif",
+      "name": "GIF Pi stabilised",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/gif",
+      "size": 11417742,
+      "createdAt": "2026-12-15T18:23:44.578Z"
+    },
+    {
+      "id": "8dc2eb5f-c7e5-484d-8990-d0e36513ec8e",
+      "path": "files/8dc2eb5f-c7e5-484d-8990-d0e36513ec8e.gif",
+      "name": "GIF dashboard priming",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/gif",
+      "size": 2447133,
+      "createdAt": "2026-12-15T18:23:44.578Z"
+    },
+    {
+      "id": "96e62360-2456-44b1-b013-bbba51d812a4",
+      "path": "files/96e62360-2456-44b1-b013-bbba51d812a4.gif",
+      "name": "GIF dashboard Interaction Guard",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/gif",
+      "size": 1986064,
+      "createdAt": "2026-12-15T18:23:44.578Z"
+    },
+    {
+      "id": "a22ac37f-7291-4d7f-a21b-bea8123a7f5d",
+      "path": "files/a22ac37f-7291-4d7f-a21b-bea8123a7f5d.gif",
+      "name": "GIF dashboard blockage",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/gif",
+      "size": 2186498,
+      "createdAt": "2026-12-15T18:23:44.578Z"
+    },
+    {
+      "id": "3b2983a5-2e95-4fc6-bc42-35b507132f46",
+      "path": "files/3b2983a5-2e95-4fc6-bc42-35b507132f46.gif",
+      "name": "GIF dashboard recovery",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/gif",
+      "size": 2104076,
+      "createdAt": "2026-12-15T18:23:44.578Z"
     }
   ]
 }
