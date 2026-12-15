@@ -915,6 +915,33 @@
       "mime": "image/png",
       "size": 71821,
       "createdAt": "2026-12-15T17:45:53.300Z"
+    },
+    {
+      "id": "81ff0be4-c6b7-41aa-a9ee-a2aea9b9f724",
+      "path": "files/81ff0be4-c6b7-41aa-a9ee-a2aea9b9f724.png",
+      "name": "Poster rig",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/png",
+      "size": 1283942,
+      "createdAt": "2026-12-15T17:48:51.385Z"
+    },
+    {
+      "id": "44b02a3d-cdc2-41f3-a2d0-26ef07cf3177",
+      "path": "files/44b02a3d-cdc2-41f3-a2d0-26ef07cf3177.png",
+      "name": "Poster numbers",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/png",
+      "size": 121139,
+      "createdAt": "2026-12-15T17:48:51.385Z"
+    },
+    {
+      "id": "aba4a0f0-66e3-4657-af5f-1e8276759c8c",
+      "path": "files/aba4a0f0-66e3-4657-af5f-1e8276759c8c.png",
+      "name": "Poster architecture",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/png",
+      "size": 127394,
+      "createdAt": "2026-12-15T17:48:51.385Z"
     }
   ]
 }
