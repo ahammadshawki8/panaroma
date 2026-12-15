@@ -35,6 +35,11 @@
       "id": "1d34d74d-b83b-4bdf-b1c0-01639bb14edf",
       "name": "Unwind",
       "createdAt": "2026-12-08T21:13:07.537Z"
+    },
+    {
+      "id": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "name": "Eddy",
+      "createdAt": "2026-12-15T17:45:53.300Z"
     }
   ],
   "files": [
@@ -865,6 +870,51 @@
       "mime": "image/png",
       "size": 330502,
       "createdAt": "2026-12-08T21:31:18.350Z"
+    },
+    {
+      "id": "1b4d81ed-c616-417d-bc1a-cd2a65531a52",
+      "path": "files/1b4d81ed-c616-417d-bc1a-cd2a65531a52.jpg",
+      "name": "Eddy rig overhead",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/jpeg",
+      "size": 178297,
+      "createdAt": "2026-12-15T17:45:53.300Z"
+    },
+    {
+      "id": "48b73e3f-569f-4884-83f1-802230e7f035",
+      "path": "files/48b73e3f-569f-4884-83f1-802230e7f035.jpg",
+      "name": "Eddy rig side",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/jpeg",
+      "size": 206779,
+      "createdAt": "2026-12-15T17:45:53.300Z"
+    },
+    {
+      "id": "20e59694-ce9d-4502-8478-15e85d10934d",
+      "path": "files/20e59694-ce9d-4502-8478-15e85d10934d.png",
+      "name": "CAD assembly",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/png",
+      "size": 1820687,
+      "createdAt": "2026-12-15T17:45:53.300Z"
+    },
+    {
+      "id": "8b9aae65-d775-4e7c-b811-9f458b43fc15",
+      "path": "files/8b9aae65-d775-4e7c-b811-9f458b43fc15.png",
+      "name": "Time to alarm",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/png",
+      "size": 84544,
+      "createdAt": "2026-12-15T17:45:53.300Z"
+    },
+    {
+      "id": "3a1eb541-31b4-40fe-bf4d-390c4407e411",
+      "path": "files/3a1eb541-31b4-40fe-bf4d-390c4407e411.png",
+      "name": "Breadboard",
+      "folderId": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
+      "mime": "image/png",
+      "size": 71821,
+      "createdAt": "2026-12-15T17:45:53.300Z"
     }
   ]
 }
