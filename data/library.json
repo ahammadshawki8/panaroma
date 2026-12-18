@@ -40,6 +40,11 @@
       "id": "13c19992-15b3-44a7-acf0-7a11b4c2369d",
       "name": "Eddy",
       "createdAt": "2026-12-15T17:45:53.300Z"
+    },
+    {
+      "id": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "name": "Mirror",
+      "createdAt": "2026-12-18T08:25:47.093Z"
     }
   ],
   "files": [
@@ -1077,6 +1082,132 @@
       "mime": "image/gif",
       "size": 2104076,
       "createdAt": "2026-12-15T18:23:44.578Z"
+    },
+    {
+      "id": "6f5fd380-b9a8-4aed-a348-b809c31322cb",
+      "path": "files/6f5fd380-b9a8-4aed-a348-b809c31322cb.png",
+      "name": "Poster numbers",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 353490,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "be0f08b5-99c2-4d1e-b480-e9a831226c09",
+      "path": "files/be0f08b5-99c2-4d1e-b480-e9a831226c09.png",
+      "name": "Poster flow",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 409366,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "89820db7-544f-4a93-a9f7-cbdbe137cbed",
+      "path": "files/89820db7-544f-4a93-a9f7-cbdbe137cbed.png",
+      "name": "Poster architecture",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 485367,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "618a2b0a-d7a1-4371-8d72-7ba43ab952fd",
+      "path": "files/618a2b0a-d7a1-4371-8d72-7ba43ab952fd.png",
+      "name": "Poster results",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 303513,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "9795cc06-8c39-4973-961c-d6531fbe30b1",
+      "path": "files/9795cc06-8c39-4973-961c-d6531fbe30b1.png",
+      "name": "Poster privacy",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 309606,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "68ada833-4f70-4022-be34-32f48414f595",
+      "path": "files/68ada833-4f70-4022-be34-32f48414f595.gif",
+      "name": "GIF register",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/gif",
+      "size": 3861779,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "33bdec42-6ede-4afd-b6ec-526c807f008e",
+      "path": "files/33bdec42-6ede-4afd-b6ec-526c807f008e.gif",
+      "name": "GIF find swaps",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/gif",
+      "size": 4284653,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "39450485-bb2d-4ad4-abf7-b63c510c3755",
+      "path": "files/39450485-bb2d-4ad4-abf7-b63c510c3755.gif",
+      "name": "GIF agents check",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/gif",
+      "size": 6420778,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "f10b16a1-79ec-4208-a248-c2a5086b2b95",
+      "path": "files/f10b16a1-79ec-4208-a248-c2a5086b2b95.gif",
+      "name": "GIF confirm",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/gif",
+      "size": 3640880,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "f289ecb9-8ae8-4f45-baef-fe4b33d32303",
+      "path": "files/f289ecb9-8ae8-4f45-baef-fe4b33d32303.png",
+      "name": "Shot hospital overview and Mirror",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 683082,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "eb8544aa-fc48-4fc0-a89c-0f7547441022",
+      "path": "files/eb8544aa-fc48-4fc0-a89c-0f7547441022.png",
+      "name": "Shot consent and decline",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 786721,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "02cf5080-dba3-4dea-9dc5-b23349908e96",
+      "path": "files/02cf5080-dba3-4dea-9dc5-b23349908e96.png",
+      "name": "Shot confirmed and family",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 553083,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "76e34cca-1e24-4fa2-b913-bcca6ec4f46a",
+      "path": "files/76e34cca-1e24-4fa2-b913-bcca6ec4f46a.png",
+      "name": "Shot exchange round",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 605808,
+      "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "52c5e5d8-e4e5-4dd3-a680-f5c18f38839c",
+      "path": "files/52c5e5d8-e4e5-4dd3-a680-f5c18f38839c.png",
+      "name": "Shot verify",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 353633,
+      "createdAt": "2026-12-18T08:25:47.093Z"
     }
   ]
 }
