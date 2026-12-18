@@ -1217,6 +1217,15 @@
       "mime": "image/png",
       "size": 523381,
       "createdAt": "2026-12-18T08:31:13.681Z"
+    },
+    {
+      "id": "a5706183-802e-49c9-bdc9-1e7c9c03d4bd",
+      "path": "files/a5706183-802e-49c9-bdc9-1e7c9c03d4bd.gif",
+      "name": "GIF meet Kip",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/gif",
+      "size": 353681,
+      "createdAt": "2026-12-18T08:45:45.917Z"
     }
   ]
 }
