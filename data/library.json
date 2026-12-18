@@ -1107,7 +1107,7 @@
       "name": "Poster architecture",
       "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
       "mime": "image/png",
-      "size": 485367,
+      "size": 471583,
       "createdAt": "2026-12-18T08:25:47.093Z"
     },
     {
@@ -1208,6 +1208,15 @@
       "mime": "image/png",
       "size": 353633,
       "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "d0620d1a-f540-47c9-a806-51fe6ce22d6c",
+      "path": "files/d0620d1a-f540-47c9-a806-51fe6ce22d6c.png",
+      "name": "Poster meet Kip",
+      "folderId": "06a39c20-b350-46b0-9093-85e1a49676dd",
+      "mime": "image/png",
+      "size": 522898,
+      "createdAt": "2026-12-18T08:31:13.681Z"
     }
   ]
 }
