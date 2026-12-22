@@ -45,6 +45,11 @@
       "id": "06a39c20-b350-46b0-9093-85e1a49676dd",
       "name": "Mirror",
       "createdAt": "2026-12-18T08:25:47.093Z"
+    },
+    {
+      "id": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "name": "Handshake",
+      "createdAt": "2026-12-22T15:41:07.513Z"
     }
   ],
   "files": [
@@ -1226,6 +1231,123 @@
       "mime": "image/gif",
       "size": 353681,
       "createdAt": "2026-12-18T08:45:45.917Z"
+    },
+    {
+      "id": "dea3f1bb-b885-4537-97db-57199843245d",
+      "path": "files/dea3f1bb-b885-4537-97db-57199843245d.png",
+      "name": "Poster architecture",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/png",
+      "size": 543823,
+      "createdAt": "2026-12-22T15:41:07.514Z"
+    },
+    {
+      "id": "729ed7fe-bf2c-4b48-bb01-15ff97e25bf8",
+      "path": "files/729ed7fe-bf2c-4b48-bb01-15ff97e25bf8.png",
+      "name": "Poster numbers",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/png",
+      "size": 289306,
+      "createdAt": "2026-12-22T15:41:07.515Z"
+    },
+    {
+      "id": "8e1e49ff-f48a-476a-8693-5960c949344d",
+      "path": "files/8e1e49ff-f48a-476a-8693-5960c949344d.png",
+      "name": "Poster flow",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/png",
+      "size": 362515,
+      "createdAt": "2026-12-22T15:41:07.516Z"
+    },
+    {
+      "id": "96eda080-37d7-4831-a5c3-1ee7463751a8",
+      "path": "files/96eda080-37d7-4831-a5c3-1ee7463751a8.png",
+      "name": "Poster differs",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/png",
+      "size": 338751,
+      "createdAt": "2026-12-22T15:41:07.517Z"
+    },
+    {
+      "id": "3876fbbb-dd5b-4051-8dd4-0cd3de68a446",
+      "path": "files/3876fbbb-dd5b-4051-8dd4-0cd3de68a446.gif",
+      "name": "GIF scope broker",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/gif",
+      "size": 3831332,
+      "createdAt": "2026-12-22T15:41:07.519Z"
+    },
+    {
+      "id": "f13b3e5c-b85b-46f7-8fbe-91f36959a9b3",
+      "path": "files/f13b3e5c-b85b-46f7-8fbe-91f36959a9b3.gif",
+      "name": "GIF fair options",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/gif",
+      "size": 4152160,
+      "createdAt": "2026-12-22T15:41:07.521Z"
+    },
+    {
+      "id": "5fde60f4-3805-41ad-aa15-eaece6e3f26b",
+      "path": "files/5fde60f4-3805-41ad-aa15-eaece6e3f26b.gif",
+      "name": "GIF blocked swap",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/gif",
+      "size": 2427891,
+      "createdAt": "2026-12-22T15:41:07.523Z"
+    },
+    {
+      "id": "aa7e7abe-b66d-4676-8e71-4bd68ba8009f",
+      "path": "files/aa7e7abe-b66d-4676-8e71-4bd68ba8009f.gif",
+      "name": "GIF offer and send",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/gif",
+      "size": 5776116,
+      "createdAt": "2026-12-22T15:41:07.525Z"
+    },
+    {
+      "id": "66854406-b6d1-4936-8003-c202f209522a",
+      "path": "files/66854406-b6d1-4936-8003-c202f209522a.gif",
+      "name": "GIF client offer",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/gif",
+      "size": 2328455,
+      "createdAt": "2026-12-22T15:41:07.527Z"
+    },
+    {
+      "id": "bc999ca6-e77f-40e0-b74f-ff915c0fab98",
+      "path": "files/bc999ca6-e77f-40e0-b74f-ff915c0fab98.gif",
+      "name": "GIF negotiate",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/gif",
+      "size": 4823862,
+      "createdAt": "2026-12-22T15:41:07.530Z"
+    },
+    {
+      "id": "23db746a-6291-4e76-bdd9-376eba7374ef",
+      "path": "files/23db746a-6291-4e76-bdd9-376eba7374ef.gif",
+      "name": "GIF deal applied",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/gif",
+      "size": 5878509,
+      "createdAt": "2026-12-22T15:41:07.533Z"
+    },
+    {
+      "id": "a4b83495-2ce4-48e6-b893-c9340852fb36",
+      "path": "files/a4b83495-2ce4-48e6-b893-c9340852fb36.gif",
+      "name": "GIF stale refused",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/gif",
+      "size": 5922301,
+      "createdAt": "2026-12-22T15:41:07.536Z"
+    },
+    {
+      "id": "25a20d8b-a2a0-4ede-8396-7b7e08a8d98a",
+      "path": "files/25a20d8b-a2a0-4ede-8396-7b7e08a8d98a.gif",
+      "name": "GIF mcp",
+      "folderId": "f1c5c250-912d-496b-a86f-0d116529513d",
+      "mime": "image/gif",
+      "size": 409070,
+      "createdAt": "2026-12-22T15:41:07.537Z"
     }
   ]
 }
